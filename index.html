@@ -4,8 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Unicowork | Espace de Coworking au Mans — Bureaux partagés centre-ville</title>
-    <meta name="description" content="Unicowork, espace de coworking au centre-ville du Mans. Bureaux dédiés, fibre optique, café inclus, panneaux acoustiques. À 200m du tram Gares. Dès 10€/jour.">
-    <meta name="keywords" content="coworking le mans, espace coworking le mans, bureau partagé le mans, location bureau le mans, coworking centre ville le mans, bureau à louer le mans, espace de travail partagé le mans, coworking sarthe">
+    <meta name="description" content="Unicowork, espace de coworking au centre-ville du Mans. Bureaux dédiés, fibre optique, café inclus, panneaux acoustiques. À 200m du tram Gares. Dès 10 € HT/jour.">
     <meta name="author" content="Unicowork">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://unicowork.fr/">
@@ -14,7 +13,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://unicowork.fr/">
     <meta property="og:title" content="Unicowork | Espace de Coworking au Mans">
-    <meta property="og:description" content="Espace de coworking chaleureux au centre-ville du Mans. Bureaux dédiés, fibre optique, café inclus. Dès 10€/jour.">
+    <meta property="og:description" content="Espace de coworking chaleureux au centre-ville du Mans. Bureaux dédiés, fibre optique, café inclus. Dès 10 € HT/jour.">
     <meta property="og:image" content="https://unicowork.fr/images/IMG_0758.jpg">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:site_name" content="Unicowork">
@@ -22,23 +21,21 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Unicowork | Espace de Coworking au Mans">
-    <meta name="twitter:description" content="Espace de coworking chaleureux au centre-ville du Mans. Bureaux dédiés, fibre optique, café inclus. Dès 10€/jour.">
+    <meta name="twitter:description" content="Espace de coworking chaleureux au centre-ville du Mans. Bureaux dédiés, fibre optique, café inclus. Dès 10 € HT/jour.">
     <meta name="twitter:image" content="https://unicowork.fr/images/IMG_0758.jpg">
 
     <!-- Geo tags pour le référencement local -->
     <meta name="geo.region" content="FR-72">
     <meta name="geo.placename" content="Le Mans">
-    <meta name="geo.position" content="47.9966;0.1956">
-    <meta name="ICBM" content="47.9966, 0.1956">
 
-    <!-- Schema.org JSON-LD Structured Data -->
+    <!-- Données structurées cohérentes avec le contenu visible -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "CoworkingSpace",
+        "@type": "LocalBusiness",
         "name": "Unicowork",
-        "description": "Espace de coworking chaleureux au centre-ville du Mans. Bureaux dédiés, fibre optique, panneaux acoustiques, café inclus.",
-        "url": "https://unicowork.fr",
+        "description": "Coworking au Mans près de la gare : postes à la journée et bureaux dédiés au mois ou à l’année, fibre optique et café inclus.",
+        "url": "https://unicowork.fr/",
         "telephone": "+33638112524",
         "email": "ljp-studio@protonmail.com",
         "address": {
@@ -49,28 +46,48 @@
             "addressRegion": "Sarthe",
             "addressCountry": "FR"
         },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 47.9966,
-            "longitude": 0.1956
-        },
         "openingHoursSpecification": [
             {
                 "@type": "OpeningHoursSpecification",
-                "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+                "dayOfWeek": [
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday"
+                ],
                 "opens": "08:00",
                 "closes": "18:00"
             }
         ],
         "priceRange": "€",
         "currenciesAccepted": "EUR",
-        "paymentAccepted": "Cash, Credit Card, Bank Transfer",
-        "image": "https://unicowork.fr/images/IMG_0758.jpg",
+        "image": [
+            "https://unicowork.fr/images/IMG_0758.jpg",
+            "https://unicowork.fr/images/IMG_0757.jpg",
+            "https://unicowork.fr/images/IMG_0755.jpg"
+        ],
         "amenityFeature": [
-            {"@type": "LocationFeatureSpecification", "name": "Fibre optique", "value": true},
-            {"@type": "LocationFeatureSpecification", "name": "Café gratuit", "value": true},
-            {"@type": "LocationFeatureSpecification", "name": "Panneaux acoustiques", "value": true},
-            {"@type": "LocationFeatureSpecification", "name": "Mobilier ergonomique", "value": true}
+            {
+                "@type": "LocationFeatureSpecification",
+                "name": "Fibre optique",
+                "value": true
+            },
+            {
+                "@type": "LocationFeatureSpecification",
+                "name": "Café inclus",
+                "value": true
+            },
+            {
+                "@type": "LocationFeatureSpecification",
+                "name": "Panneaux acoustiques",
+                "value": true
+            },
+            {
+                "@type": "LocationFeatureSpecification",
+                "name": "Mobilier ergonomique",
+                "value": true
+            }
         ],
         "hasOfferCatalog": {
             "@type": "OfferCatalog",
@@ -81,28 +98,74 @@
                     "name": "Journée de coworking",
                     "price": "10",
                     "priceCurrency": "EUR",
-                    "description": "Poste de travail pour la journée avec wifi fibre et café inclus"
+                    "description": "Poste de travail pour la journée avec wifi fibre et café inclus",
+                    "priceSpecification": {
+                        "@type": "UnitPriceSpecification",
+                        "price": "10",
+                        "priceCurrency": "EUR",
+                        "unitText": "jour",
+                        "valueAddedTaxIncluded": false
+                    },
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Journée de coworking",
+                        "provider": {
+                            "@id": "https://unicowork.fr/#unicowork"
+                        }
+                    }
                 },
                 {
                     "@type": "Offer",
                     "name": "Abonnement mensuel coworking",
                     "price": "200",
                     "priceCurrency": "EUR",
-                    "description": "Bureau dédié réservé avec double des clés, wifi fibre et café inclus"
+                    "description": "Bureau dédié réservé avec double des clés, wifi fibre et café inclus",
+                    "priceSpecification": {
+                        "@type": "UnitPriceSpecification",
+                        "price": "200",
+                        "priceCurrency": "EUR",
+                        "unitText": "mois",
+                        "valueAddedTaxIncluded": false
+                    },
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Abonnement mensuel coworking",
+                        "provider": {
+                            "@id": "https://unicowork.fr/#unicowork"
+                        }
+                    }
                 },
                 {
                     "@type": "Offer",
                     "name": "Abonnement annuel coworking",
                     "price": "2000",
                     "priceCurrency": "EUR",
-                    "description": "Bureau dédié réservé à l'année avec double des clés, wifi fibre et café inclus"
+                    "description": "Bureau dédié réservé à l'année avec double des clés, wifi fibre et café inclus",
+                    "priceSpecification": {
+                        "@type": "UnitPriceSpecification",
+                        "price": "2000",
+                        "priceCurrency": "EUR",
+                        "unitText": "an",
+                        "valueAddedTaxIncluded": false
+                    },
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Abonnement annuel coworking",
+                        "provider": {
+                            "@id": "https://unicowork.fr/#unicowork"
+                        }
+                    }
                 }
             ]
+        },
+        "@id": "https://unicowork.fr/#unicowork",
+        "areaServed": {
+            "@type": "City",
+            "name": "Le Mans"
         }
     }
     </script>
 
-    <!-- FAQ Schema pour apparaître en rich snippet -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -113,7 +176,7 @@
                 "name": "Combien coûte un espace de coworking au Mans ?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Chez Unicowork, les tarifs commencent à 10€ HT la journée pour un poste de travail avec wifi fibre et café inclus. L'abonnement mensuel avec bureau dédié est à 200€ HT/mois, et l'abonnement annuel revient à 166€ HT/mois (2 000€ HT/an). Tous les forfaits incluent la fibre optique, le café et le thé à volonté."
+                    "text": "Chez Unicowork, les tarifs commencent à 10€ HT la journée pour un poste de travail avec wifi fibre et café inclus. L'abonnement mensuel avec bureau dédié est à 200€ HT/mois, et l’abonnement annuel coûte 2 000 € HT/an, soit environ 166,67 € HT/mois. Tous les forfaits incluent la fibre optique, le café et le thé à volonté."
                 }
             },
             {
@@ -121,7 +184,7 @@
                 "name": "Où se trouve Unicowork au Mans ?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Unicowork est situé au 120 rue du Bourg Belé, 72000 Le Mans, en plein centre-ville. L'espace de coworking est à seulement 200 mètres de l'arrêt de tram Gares, ce qui en fait le coworking le plus accessible du Mans."
+                    "text": "Unicowork se trouve au 120 rue du Bourg Belé, 72000 Le Mans, près de la gare et à environ 200 mètres de l'arrêt de tram Gares."
                 }
             },
             {
@@ -145,7 +208,7 @@
                 "name": "Quels sont les horaires d'ouverture ?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Unicowork est ouvert du lundi au vendredi de 8h00 à 18h00. Les abonnés mensuels et annuels disposent de leurs propres clés pour un accès flexible selon leurs besoins."
+                    "text": "Les visiteurs à la journée sont accueillis du lundi au vendredi, de 8 h à 18 h, sous réserve de disponibilité. Les abonnés mensuels et annuels disposent de leurs propres clés pour un accès flexible."
                 }
             },
             {
@@ -153,7 +216,7 @@
                 "name": "Y a-t-il des places de parking à proximité ?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Oui, plusieurs parkings publics se trouvent à proximité immédiate d'Unicowork en centre-ville du Mans. L'espace est aussi accessible à pied depuis la gare et à 200 mètres de l'arrêt de tram Gares."
+                    "text": "Oui, plusieurs parkings publics se trouvent à proximité immédiate d'Unicowork en centre-ville du Mans. L'espace est aussi accessible à pied depuis la gare et à 200 mètres de l'arrêt de tram \"Gares\"."
                 }
             },
             {
@@ -163,47 +226,30 @@
                     "@type": "Answer",
                     "text": "Bien sûr ! Vous pouvez accueillir vos clients et partenaires chez Unicowork. L'espace dispose d'un coin détente avec canapé idéal pour les rendez-vous dans un cadre professionnel et convivial."
                 }
+            },
+            {
+                "@type": "Question",
+                "name": "Comment demander une journée de coworking au Mans ?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Pour une journée à 10 € HT, contactez Unicowork par e-mail ou téléphone en indiquant la date souhaitée, l’heure d’arrivée et le nombre de personnes. Attendez la confirmation de disponibilité avant de vous déplacer."
+                }
             }
-        ]
+        ],
+        "@id": "https://unicowork.fr/#faq"
     }
     </script>
 
-    <!-- LocalBusiness Schema complémentaire -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "LocalBusiness",
+        "@type": "WebSite",
+        "@id": "https://unicowork.fr/#website",
+        "url": "https://unicowork.fr/",
         "name": "Unicowork",
-        "description": "Espace de coworking au centre-ville du Mans avec bureaux dédiés, fibre optique et café inclus.",
-        "url": "https://unicowork.fr",
-        "telephone": "+33638112524",
-        "email": "vincent@famille-porte.eu",
-        "image": "https://unicowork.fr/images/IMG_0758.jpg",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "120 rue du Bourg Belé",
-            "addressLocality": "Le Mans",
-            "postalCode": "72000",
-            "addressRegion": "Sarthe",
-            "addressCountry": "FR"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 47.9966,
-            "longitude": 0.1956
-        },
-        "openingHoursSpecification": [
-            {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
-                "opens": "08:00",
-                "closes": "18:00"
-            }
-        ],
-        "priceRange": "€",
-        "areaServed": {
-            "@type": "City",
-            "name": "Le Mans"
+        "inLanguage": "fr-FR",
+        "publisher": {
+            "@id": "https://unicowork.fr/#unicowork"
         }
     }
     </script>
@@ -213,7 +259,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Outfit:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
     <style>
         :root {
             --green: #2D4A3E;
@@ -962,15 +1008,14 @@
         }
 
         /* ANIMATIONS */
-        .fade-up {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-
-        .fade-up.visible {
-            opacity: 1;
-            transform: translateY(0);
+        @media (prefers-reduced-motion: no-preference) {
+            .fade-up.visible {
+                animation: fade-up-in 0.6s ease-out both;
+            }
+            @keyframes fade-up-in {
+                from { opacity: 0.75; transform: translateY(12px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
         }
 
         /* RESPONSIVE */
@@ -1093,12 +1138,12 @@
 <!-- HERO -->
 <header class="hero">
     <div class="hero-bg">
-        <img src="images/IMG_0758.jpg" alt="Espace de coworking Unicowork au centre-ville du Mans — bureaux partagés avec mur végétal" width="1920" height="1280" fetchpriority="high">
+        <img src="images/IMG_0758.jpg" alt="Espace de coworking Unicowork au centre-ville du Mans — bureaux partagés avec mur végétal" width="1800" height="1228" fetchpriority="high">
     </div>
     <div class="hero-content">
         <div class="hero-tag">Coworking au Mans • Centre-ville</div>
-        <h1>Travaillez <em>autrement</em>, ensemble.</h1>
-        <p>Un espace de coworking chaleureux pour les indépendants et entrepreneurs au cœur du Mans. Bureau dédié, fibre, café — tout est prêt.</p>
+        <h1>Coworking au Mans, <em>près de la gare.</em></h1>
+        <p>Unicowork accueille les indépendants, télétravailleurs et entrepreneurs au 120 rue du Bourg Belé. Une journée à 10 € HT ou un bureau dédié à 200 € HT par mois, avec fibre et café inclus.</p>
         <div class="hero-actions">
             <a href="#pricing" class="btn btn-primary">Voir les tarifs</a>
             <a href="#about" class="btn btn-outline">Découvrir l'espace</a>
@@ -1106,6 +1151,7 @@
     </div>
 </header>
 
+<main>
 <!-- ABOUT -->
 <section class="about" id="about">
     <div class="about-grid">
@@ -1113,7 +1159,7 @@
             <span class="section-label">L'espace</span>
             <h2 class="section-title">Un espace de coworking au Mans,<br>pensé pour bien travailler.</h2>
             <p>Unicowork, c'est un espace de coworking au centre-ville du Mans pensé par des entrepreneurs pour des entrepreneurs. On a voulu créer l'endroit où on aimerait travailler nous-mêmes : lumineux, calme, bien équipé, et avec des gens intéressants autour.</p>
-            <p>Panneaux acoustiques aux murs, mur végétal, mobilier ergonomique — chaque détail de notre bureau partagé a été choisi pour que vous puissiez vous concentrer sur ce qui compte : votre projet. Situé à 200 mètres de l'arrêt de tram Gares, Unicowork est l'espace de travail partagé le plus accessible du Mans.</p>
+            <p>Panneaux acoustiques aux murs, mur végétal, mobilier ergonomique — chaque détail de notre bureau partagé a été choisi pour que vous puissiez vous concentrer sur ce qui compte : votre projet. Unicowork se situe à proximité de la gare, à environ 200 mètres de l'arrêt de tram Gares.</p>
             <div class="about-stats">
                 <div class="stat">
                     <div class="stat-number">200m</div>
@@ -1134,9 +1180,9 @@
             </div>
         </div>
         <div class="about-images fade-up">
-            <img src="images/IMG_0755.jpg" alt="Espace de travail collaboratif au coworking Unicowork Le Mans" width="800" height="600" loading="lazy">
-            <img src="images/IMG_0753.jpg" alt="Poste de travail équipé avec multi-écrans au coworking Le Mans" width="800" height="600" loading="lazy">
-            <img src="images/IMG_0756.jpg" alt="Coin détente et canapé de l'espace coworking Unicowork" width="800" height="600" loading="lazy">
+            <img src="images/IMG_0755.jpg" alt="Espace de travail collaboratif au coworking Unicowork Le Mans" width="952" height="1069" loading="lazy">
+            <img src="images/IMG_0753.jpg" alt="Poste de travail équipé avec multi-écrans au coworking Le Mans" width="810" height="1120" loading="lazy">
+            <img src="images/IMG_0756.jpg" alt="Coin détente et canapé de l'espace coworking Unicowork" width="952" height="927" loading="lazy">
         </div>
     </div>
 </section>
@@ -1149,23 +1195,23 @@
     </div>
     <div class="gallery-scroll">
         <div class="gallery-item">
-            <img src="images/IMG_0757.jpg" alt="Vue d'ensemble de l'espace de coworking Unicowork au Mans" width="800" height="600" loading="lazy">
+            <img src="images/IMG_0757.jpg" alt="Vue d'ensemble de l'espace de coworking Unicowork au Mans" width="1800" height="1159" loading="lazy">
             <p>Vue d'ensemble de l'espace</p>
         </div>
         <div class="gallery-item">
-            <img src="images/IMG_0754.jpg" alt="Mur végétal et poste de travail au coworking Unicowork Le Mans" width="800" height="600" loading="lazy">
+            <img src="images/IMG_0754.jpg" alt="Mur végétal et poste de travail au coworking Unicowork Le Mans" width="780" height="1159" loading="lazy">
             <p>Mur végétal & poste de travail</p>
         </div>
         <div class="gallery-item">
-            <img src="images/IMG_0755.jpg" alt="Espace de travail collaboratif avec bureaux partagés au Mans" width="800" height="600" loading="lazy">
+            <img src="images/IMG_0755.jpg" alt="Espace de travail collaboratif avec bureaux partagés au Mans" width="952" height="1069" loading="lazy">
             <p>Espace de travail collaboratif</p>
         </div>
         <div class="gallery-item">
-            <img src="images/IMG_0753.jpg" alt="Bureau multi-écrans et coin bar au coworking Le Mans" width="800" height="600" loading="lazy">
+            <img src="images/IMG_0753.jpg" alt="Bureau multi-écrans et coin bar au coworking Le Mans" width="810" height="1120" loading="lazy">
             <p>Zone multi-écrans & bar</p>
         </div>
         <div class="gallery-item">
-            <img src="images/IMG_0756.jpg" alt="Coin détente avec canapé à l'espace de coworking Unicowork" width="800" height="600" loading="lazy">
+            <img src="images/IMG_0756.jpg" alt="Coin détente avec canapé à l'espace de coworking Unicowork" width="952" height="927" loading="lazy">
             <p>Coin détente & réunion informelle</p>
         </div>
     </div>
@@ -1200,7 +1246,7 @@
         </div>
         <div class="feature-card fade-up">
             <div class="feature-icon">🚋</div>
-            <h3>Hyper accessible</h3>
+            <h3>Près de la gare</h3>
             <p>À 200 mètres de l'arrêt de tram "Gares" du Mans. En plein centre-ville, tout est à portée.</p>
         </div>
         <div class="feature-card fade-up">
@@ -1216,7 +1262,7 @@
     <div class="pricing-header fade-up">
         <span class="section-label">Tarifs</span>
         <h2 class="section-title">Simple et transparent</h2>
-        <p>Sans engagement, sans surprise. Choisissez la formule qui vous convient.</p>
+        <p>Choisissez une journée ponctuelle, un bureau dédié au mois ou une formule annuelle.</p>
     </div>
     <div class="pricing-grid">
         <div class="pricing-card fade-up">
@@ -1229,7 +1275,7 @@
                 <li>Café & thé inclus</li>
                 <li>Accès 8h — 18h</li>
             </ul>
-            <a href="mailto:ljp-studio@protonmail.com?subject=Réservation journée" class="btn btn-outline" style="color: var(--green); border-color: var(--green);">Réserver</a>
+            <a href="mailto:ljp-studio@protonmail.com?subject=Demande%20de%20journee%20Unicowork&amp;body=Bonjour%2C%0D%0AJe%20souhaite%20venir%20travailler%20chez%20Unicowork.%0D%0ADate%20souhaitee%20%3A%0D%0AHeure%20d%27arrivee%20%3A%0D%0ANombre%20de%20personnes%20%3A%0D%0AMerci%20de%20me%20confirmer%20la%20disponibilite." class="btn btn-outline" style="color: var(--green); border-color: var(--green);">Demander une journée</a>
         </div>
         <div class="pricing-card featured fade-up">
             <div class="pricing-badge">Populaire</div>
@@ -1243,12 +1289,12 @@
                 <li>Vos propres clés</li>
                 <li>Accès flexible</li>
             </ul>
-            <a href="mailto:ljp-studio@protonmail.com?subject=Réservation mensuelle" class="btn btn-green">Réserver</a>
+            <a href="mailto:ljp-studio@protonmail.com?subject=R%C3%A9servation%20mensuelle" class="btn btn-green">Réserver</a>
         </div>
         <div class="pricing-card fade-up">
             <h3>Annuel</h3>
-            <div class="price">166€ <span>HT / mois</span></div>
-            <div class="price-note">Soit 2 000€ HT / an — Économisez 17%</div>
+            <div class="price">2 000€ <span>HT / an</span></div>
+            <div class="price-note">Soit environ 166,67 € HT/mois (17 % d’économie).</div>
             <ul class="pricing-perks">
                 <li>Bureau dédié réservé</li>
                 <li>Wifi fibre optique</li>
@@ -1256,7 +1302,7 @@
                 <li>Vos propres clés</li>
                 <li>Accès flexible</li>
             </ul>
-            <a href="mailto:ljp-studio@protonmail.com?subject=Réservation annuelle" class="btn btn-outline" style="color: var(--green); border-color: var(--green);">Réserver</a>
+            <a href="mailto:ljp-studio@protonmail.com?subject=R%C3%A9servation%20annuelle" class="btn btn-outline" style="color: var(--green); border-color: var(--green);">Réserver</a>
         </div>
     </div>
 </section>
@@ -1266,7 +1312,7 @@
     <div class="location-grid">
         <div class="location-info fade-up">
             <span class="section-label">Accès</span>
-            <h2 class="section-title">Nous trouver</h2>
+            <h2 class="section-title">Coworking près de la gare du Mans</h2>
             <ul class="location-details">
                 <li>
                     <div class="icon">📍</div>
@@ -1286,21 +1332,21 @@
                     <div class="icon">🕐</div>
                     <div>
                         <strong>Horaires</strong>
-                        <span>Lundi — Vendredi, 8h00 — 18h00</span>
+                        <span>Visiteurs : lundi au vendredi, 8 h – 18 h</span>
                     </div>
                 </li>
                 <li>
                     <div class="icon">📞</div>
                     <div>
                         <strong>Contact</strong>
-                        <span>06 38 11 25 24 — ljp-studio@protonmail.com</span>
+                        <span><a href="tel:+33638112524">06 38 11 25 24</a> — <a href="mailto:ljp-studio@protonmail.com">ljp-studio@protonmail.com</a></span>
                     </div>
                 </li>
             </ul>
-            <a href="mailto:ljp-studio@protonmail.com?subject=Visite Unicowork" class="btn btn-green">Planifier une visite</a>
+            <a href="mailto:ljp-studio@protonmail.com?subject=Visite%20Unicowork" class="btn btn-green">Planifier une visite</a>
         </div>
         <div class="location-map fade-up">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2677.5!2d0.1956!3d47.9966!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e28870e7f1c5a1%3A0x0!2s120+Rue+du+Bourg+Bel%C3%A9%2C+72000+Le+Mans!5e0!3m2!1sfr!2sfr!4v1700000000000!5m2!1sfr!2sfr" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <iframe title="Carte : Unicowork au Mans" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2677.5!2d0.1956!3d47.9966!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e28870e7f1c5a1%3A0x0!2s120+Rue+du+Bourg+Bel%C3%A9%2C+72000+Le+Mans!5e0!3m2!1sfr!2sfr!4v1700000000000!5m2!1sfr!2sfr" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
     </div>
 </section>
@@ -1315,11 +1361,11 @@
         <div class="faq-list">
             <details class="faq-item fade-up">
                 <summary>Combien coûte un espace de coworking au Mans ?</summary>
-                <p>Chez Unicowork, les tarifs commencent à 10€ HT la journée pour un poste de travail avec wifi fibre et café inclus. L'abonnement mensuel avec bureau dédié est à 200€ HT/mois, et l'abonnement annuel revient à 166€ HT/mois (2 000€ HT/an). Tous les forfaits incluent la fibre optique, le café et le thé à volonté.</p>
+                <p>Chez Unicowork, les tarifs commencent à 10€ HT la journée pour un poste de travail avec wifi fibre et café inclus. L'abonnement mensuel avec bureau dédié est à 200€ HT/mois, et l’abonnement annuel coûte 2 000 € HT/an, soit environ 166,67 € HT/mois. Tous les forfaits incluent la fibre optique, le café et le thé à volonté.</p>
             </details>
             <details class="faq-item fade-up">
                 <summary>Où se trouve Unicowork au Mans ?</summary>
-                <p>Unicowork est situé au 120 rue du Bourg Belé, 72000 Le Mans, en plein centre-ville. L'espace de coworking est à seulement 200 mètres de l'arrêt de tram "Gares", ce qui en fait le coworking le plus accessible du Mans.</p>
+                <p>Unicowork se trouve au 120 rue du Bourg Belé, 72000 Le Mans, près de la gare et à environ 200 mètres de l'arrêt de tram Gares.</p>
             </details>
             <details class="faq-item fade-up">
                 <summary>Quels équipements sont inclus dans le coworking ?</summary>
@@ -1331,7 +1377,7 @@
             </details>
             <details class="faq-item fade-up">
                 <summary>Quels sont les horaires d'ouverture ?</summary>
-                <p>Unicowork est ouvert du lundi au vendredi de 8h00 à 18h00. Les abonnés mensuels et annuels disposent de leurs propres clés pour un accès flexible selon leurs besoins.</p>
+                <p>Les visiteurs à la journée sont accueillis du lundi au vendredi, de 8 h à 18 h, sous réserve de disponibilité. Les abonnés mensuels et annuels disposent de leurs propres clés pour un accès flexible.</p>
             </details>
             <details class="faq-item fade-up">
                 <summary>Y a-t-il des places de parking à proximité ?</summary>
@@ -1340,6 +1386,10 @@
             <details class="faq-item fade-up">
                 <summary>Peut-on recevoir des clients dans l'espace ?</summary>
                 <p>Bien sûr ! Vous pouvez accueillir vos clients et partenaires chez Unicowork. L'espace dispose d'un coin détente avec canapé idéal pour les rendez-vous dans un cadre professionnel et convivial.</p>
+            </details>
+            <details class="faq-item fade-up">
+                <summary>Comment demander une journée de coworking au Mans ?</summary>
+                <p>Pour une journée à 10 € HT, contactez Unicowork par e-mail ou téléphone en indiquant la date souhaitée, l’heure d’arrivée et le nombre de personnes. Attendez la confirmation de disponibilité avant de vous déplacer.</p>
             </details>
         </div>
     </div>
@@ -1352,12 +1402,14 @@
     <a href="mailto:ljp-studio@protonmail.com?subject=Visite%20Unicowork" class="btn btn-primary" style="font-size: 1.05rem;">Planifier une visite →</a>
 </section>
 
+</main>
 <!-- FOOTER -->
 <footer>
     <div class="footer-logo">Unicowork</div>
     <div class="footer-links">
         <a href="mailto:ljp-studio@protonmail.com">ljp-studio@protonmail.com</a>
         <a href="tel:+33638112524">06 38 11 25 24</a>
+        <a href="contact.html">Contact et réservation</a>
         <a href="mentions-legales.html">Mentions légales</a>
         <span style="color: rgba(255,255,255,0.3); font-size: 0.85rem;">© 2026 Unicowork — marque de LJP Immo</span>
     </div>
@@ -1383,15 +1435,17 @@
     });
 
     // Fade-up observer
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('visible');
-            }
-        });
-    }, { threshold: 0.15 });
-
-    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+    if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15 });
+        document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+    }
 </script>
 
 </body>
