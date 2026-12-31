@@ -3,6 +3,14 @@
   const EMAIL = 'ljp-studio@protonmail.com';
   const OFFRES = Object.freeze({journee:'Journée de coworking (10 € HT)',visite:'Visite sur rendez-vous',mensuel:'Bureau dédié mensuel (200 € HT/mois)',annuel:'Bureau dédié annuel (2 000 € HT/an)',question:'Autre demande'});
   function offerFromSearch(search) { const offer=new URLSearchParams(search).get('offre'); return Object.hasOwn(OFFRES,offer)?offer:'visite'; }
+  const TALLY_FORMULAS=Object.freeze({journee:'Journée – 10 € HT',visite:'Visite sur rendez-vous',mensuel:'Bureau dédié mensuel – 200 € HT/mois',annuel:'Bureau dédié annuel – 2 000 € HT/an',question:'Autre demande'});
+  function tallyUrls(search){
+    const offer=new URLSearchParams(search).get('offre');
+    const query=new URLSearchParams({transparentBackground:'1'});
+    const direct=new URLSearchParams();
+    if(Object.hasOwn(TALLY_FORMULAS,offer)){query.set('formule',TALLY_FORMULAS[offer]);direct.set('formule',TALLY_FORMULAS[offer]);}
+    return {embed:'https://tally.so/embed/o9oxaO?'+query.toString(),direct:'https://tally.so/r/o9oxaO'+(direct.size?'?'+direct.toString():'')};
+  }
   function buildRequest({offre,nom,date,heure,personnes,message}) {
     if (!Object.hasOwn(OFFRES,offre)) throw new Error('Choisissez votre formule.');
     const cleanNom=String(nom).trim(); const count=Number(personnes);
@@ -17,8 +25,12 @@
     const gmail='https://mail.google.com/mail/?'+new URLSearchParams({view:'cm',fs:'1',to:EMAIL,su:subject,body}).toString();
     return {subject,body,mailto,gmail};
   }
-  if(typeof module==='object'&&module.exports){module.exports={offerFromSearch,buildRequest,OFFRES};return;}
-  const by=id=>document.getElementById(id); const form=by('request-form');if(!form)return;
+  if(typeof module==='object'&&module.exports){module.exports={offerFromSearch,buildRequest,OFFRES,tallyUrls,TALLY_FORMULAS};return;}
+  const by=id=>document.getElementById(id);
+  const tally=tallyUrls(location.search); const frame=by('tally-request'), link=by('tally-open');
+  if(frame && frame.getAttribute('src')!==tally.embed) frame.src=tally.embed;
+  if(link) link.href=tally.direct;
+  const form=by('request-form');if(!form)return;
   const status=by('form-status'),prepared=by('prepared-actions');let request=null;
   by('offre').value=offerFromSearch(location.search);by('request-fields').disabled=false;
   form.addEventListener('input',()=>{if(request){request=null;prepared.hidden=true;status.textContent='Votre demande a changé : préparez le message à nouveau.'}});

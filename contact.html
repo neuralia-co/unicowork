@@ -31,6 +31,7 @@
     .form-layout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:1.5rem;align-items:start;margin:1.5rem 0 2rem}
     .form-card,.message-card{padding:1.4rem;background:var(--cream);border-radius:1rem;min-width:0}.form-card h2,.message-card h2{margin-top:0}
     fieldset{margin:0;padding:0;border:0;min-width:0}label{display:block;font-weight:600;margin:1rem 0 .25rem}input,select,textarea{width:100%;font:inherit;border:1px solid #b5c2b9;border-radius:.5rem;background:white;color:var(--ink);padding:.65rem;min-height:44px}textarea{resize:vertical;min-height:7rem}button{font:inherit;cursor:pointer;border:0}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--wood);outline-offset:3px}button:disabled,fieldset:disabled{opacity:.6;cursor:not-allowed}.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}.help{font-size:.92rem;color:#4f6258;margin:.35rem 0}.form-card .btn{margin-top:1rem}.message-card .btn{display:block;width:100%;text-align:center;margin:.6rem 0}.btn-secondary{background:transparent;color:var(--green);border:1px solid var(--green)}.btn-secondary:hover{background:#e2eadf;color:var(--green)}.message-card textarea{min-height:11rem}.email-line{font-size:.95rem;word-break:break-word;margin:.5rem 0}.field-status{min-height:1.6em;font-size:.95rem;color:var(--green)}.form-card :focus-visible{outline-color:var(--wood)}#demande{scroll-margin-top:1rem}
+    .tally-section{margin:2rem 0;scroll-margin-top:1rem}.tally-shell{max-width:48rem;margin:auto;background:var(--paper);border:1px solid #e8e0d0;border-radius:1rem;overflow:hidden}.tally-shell iframe{display:block;width:100%;height:1000px;border:0;background:var(--paper)}.fallback{margin:2rem 0}.fallback summary{cursor:pointer;color:var(--green);font-weight:600}.tally-escape{text-align:center;padding:0 1rem 1rem}
     @media(max-width:46rem){.form-layout{grid-template-columns:1fr}.row{grid-template-columns:1fr;gap:0}header,main,footer{padding:1rem}.form-card,.message-card{padding:1rem}}
   </style>
   <script defer src="/js/contact.js"></script>
@@ -47,7 +48,17 @@
       <section class="card"><h2>Visite sur rendez-vous</h2><p>Découvrez l’espace et échangez avec nous avant de choisir une formule.</p><a class="btn" href="?offre=visite#demande">Proposer un rendez-vous</a></section>
       <section class="card"><h2>Bureau dédié</h2><p>200 € HT par mois ou 2 000 € HT par an. Bureau réservé, fibre, café et accès flexible avec vos clés.</p><a class="btn" href="?offre=mensuel#demande">Demander une disponibilité</a></section>
     </div>
-    <section id="demande" aria-labelledby="demande-title" class="form-layout">
+    <section id="demande" class="tally-section" aria-labelledby="contact-request-title">
+      <h2 id="contact-request-title">Envoyez votre demande</h2>
+      <p>Choisissez votre formule, indiquez vos coordonnées et vos disponibilités, puis envoyez le formulaire. Nous vous répondrons pour confirmer la disponibilité.</p>
+      <div class="tally-shell">
+        <iframe id="tally-request" title="Formulaire de demande Unicowork" src="https://tally.so/embed/o9oxaO?transparentBackground=1" referrerpolicy="no-referrer" loading="lazy"></iframe>
+        <p class="tally-escape">Si le formulaire ne s’affiche pas, <a id="tally-open" href="https://tally.so/r/o9oxaO" target="_blank" rel="noopener noreferrer">ouvrez-le directement</a> ou <a href="mailto:ljp-studio@protonmail.com">contactez-nous par e-mail</a>.</p>
+      </div>
+      <p class="help">Les demandes sont traitées par LJP Immo avec le service Tally. <a href="/mentions-legales.html">Informations sur vos données personnelles</a>.</p>
+    </section>
+    <details class="fallback"><summary>Autre moyen de contact : préparer un e-mail</summary>
+    <section aria-labelledby="demande-title" class="form-layout">
       <div class="form-card">
         <h2 id="demande-title">Préparer votre demande</h2>
         <p>Choisissez une formule et indiquez vos disponibilités. Vous pourrez envoyer votre demande par e-mail ou nous appeler.</p>
@@ -80,6 +91,7 @@
         <a class="btn btn-secondary" href="tel:+33638112524">Appeler le 06 38 11 25 24</a>
       </div>
     </section>
+    </details>
     <p class="notice">Une demande ne vaut pas réservation : attendez notre confirmation de disponibilité avant de vous déplacer.</p>
     <section>
       <h2>Nous contacter directement</h2>
