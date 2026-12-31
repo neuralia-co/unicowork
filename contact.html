@@ -28,7 +28,12 @@
     .btn{display:inline-block;background:var(--green);color:white;text-decoration:none;border-radius:.5rem;padding:.7rem 1rem;font-weight:600}
     .btn:hover{background:#3a6b56}.notice{border-left:4px solid var(--wood);padding:.7rem 1rem;background:var(--cream)}
     address{font-style:normal}footer{border-top:1px solid #e8e0d0;font-size:.9rem}
+    .form-layout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:1.5rem;align-items:start;margin:1.5rem 0 2rem}
+    .form-card,.message-card{padding:1.4rem;background:var(--cream);border-radius:1rem;min-width:0}.form-card h2,.message-card h2{margin-top:0}
+    fieldset{margin:0;padding:0;border:0;min-width:0}label{display:block;font-weight:600;margin:1rem 0 .25rem}input,select,textarea{width:100%;font:inherit;border:1px solid #b5c2b9;border-radius:.5rem;background:white;color:var(--ink);padding:.65rem;min-height:44px}textarea{resize:vertical;min-height:7rem}button{font:inherit;cursor:pointer;border:0}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--wood);outline-offset:3px}button:disabled,fieldset:disabled{opacity:.6;cursor:not-allowed}.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}.help{font-size:.92rem;color:#4f6258;margin:.35rem 0}.form-card .btn{margin-top:1rem}.message-card .btn{display:block;width:100%;text-align:center;margin:.6rem 0}.btn-secondary{background:transparent;color:var(--green);border:1px solid var(--green)}.btn-secondary:hover{background:#e2eadf;color:var(--green)}.message-card textarea{min-height:11rem}.email-line{font-size:.95rem;word-break:break-word;margin:.5rem 0}.field-status{min-height:1.6em;font-size:.95rem;color:var(--green)}.form-card :focus-visible{outline-color:var(--wood)}#demande{scroll-margin-top:1rem}
+    @media(max-width:46rem){.form-layout{grid-template-columns:1fr}.row{grid-template-columns:1fr;gap:0}header,main,footer{padding:1rem}.form-card,.message-card{padding:1rem}}
   </style>
+  <script defer src="/js/contact.js"></script>
 </head>
 <body>
   <header><a class="brand" href="/">Unicowork</a><a href="/#pricing">Voir les tarifs</a></header>
@@ -38,11 +43,44 @@
       <p>Unicowork vous accueille au 120 rue du Bourg Belé, 72000 Le Mans, près de la gare. Choisissez votre formule et demandez directement une disponibilité.</p>
     </div>
     <div class="grid">
-      <section class="card"><h2>Journée : 10 € HT</h2><p>Un poste de travail, la fibre, le café et le thé. Du lundi au vendredi de 8 h à 18 h, sous réserve de disponibilité.</p><a class="btn" href="mailto:ljp-studio@protonmail.com?subject=Demande%20de%20journ%C3%A9e%20Unicowork&amp;body=Bonjour%2C%0D%0AJe%20souhaite%20venir%20travailler%20chez%20Unicowork.%0D%0ADate%20souhait%C3%A9e%20%3A%0D%0AHeure%20d%E2%80%99arriv%C3%A9e%20%3A%0D%0ANombre%20de%20personnes%20%3A%0D%0AMerci%20de%20me%20confirmer%20la%20disponibilit%C3%A9.">Demander une journée</a></section>
-      <section class="card"><h2>Visite sur rendez-vous</h2><p>Découvrez l’espace et échangez avec nous avant de choisir une formule.</p><a class="btn" href="mailto:ljp-studio@protonmail.com?subject=Visite%20Unicowork&amp;body=Bonjour%2C%0D%0AJe%20souhaite%20visiter%20Unicowork.%0D%0ADate%28s%29%20%2F%20heure%28s%29%20souhait%C3%A9e%28s%29%20%3A%0D%0AMerci%20de%20me%20confirmer%20le%20rendez-vous.">Proposer un rendez-vous</a></section>
-      <section class="card"><h2>Bureau dédié</h2><p>200 € HT par mois ou 2 000 € HT par an. Bureau réservé, fibre, café et accès flexible avec vos clés.</p><a class="btn" href="mailto:ljp-studio@protonmail.com?subject=Bureau%20d%C3%A9di%C3%A9%20Unicowork&amp;body=Bonjour%2C%0D%0AJe%20souhaite%20en%20savoir%20plus%20sur%20les%20bureaux%20d%C3%A9di%C3%A9s.%0D%0AFormule%20%28mensuelle%20ou%20annuelle%29%20%3A%0D%0ADate%20de%20d%C3%A9but%20souhait%C3%A9e%20%3A%0D%0AMerci%20de%20me%20confirmer%20la%20disponibilit%C3%A9.">Demander une disponibilité</a></section>
+      <section class="card"><h2>Journée : 10 € HT</h2><p>Un poste de travail, la fibre, le café et le thé. Du lundi au vendredi de 8 h à 18 h, sous réserve de disponibilité.</p><a class="btn" href="?offre=journee#demande">Demander une journée</a></section>
+      <section class="card"><h2>Visite sur rendez-vous</h2><p>Découvrez l’espace et échangez avec nous avant de choisir une formule.</p><a class="btn" href="?offre=visite#demande">Proposer un rendez-vous</a></section>
+      <section class="card"><h2>Bureau dédié</h2><p>200 € HT par mois ou 2 000 € HT par an. Bureau réservé, fibre, café et accès flexible avec vos clés.</p><a class="btn" href="?offre=mensuel#demande">Demander une disponibilité</a></section>
     </div>
-    <p class="notice">Ces boutons ouvrent votre messagerie avec un brouillon à compléter et à envoyer. Une demande ne vaut pas réservation : attendez notre confirmation avant de vous déplacer.</p>
+    <section id="demande" aria-labelledby="demande-title" class="form-layout">
+      <div class="form-card">
+        <h2 id="demande-title">Préparer votre demande</h2>
+        <p>Choisissez une formule et indiquez vos disponibilités. Vous pourrez envoyer votre demande par e-mail ou nous appeler.</p>
+        <form id="request-form" action="#demande" method="get">
+          <fieldset id="request-fields" disabled>
+            <label for="offre">Votre besoin</label>
+            <select id="offre" required><option value="journee">Journée — 10 € HT</option><option value="visite">Visite sur rendez-vous</option><option value="mensuel">Bureau dédié — 200 € HT/mois</option><option value="annuel">Bureau dédié — 2 000 € HT/an</option><option value="question">Autre demande</option></select>
+            <label for="nom">Votre nom</label><input id="nom" autocomplete="name" maxlength="100" required>
+            <div class="row"><div><label for="date">Date souhaitée (facultatif)</label><input id="date" type="date"></div><div><label for="heure">Heure souhaitée (facultatif)</label><input id="heure" type="time"></div></div>
+            <label for="personnes">Nombre de personnes</label><input id="personnes" type="number" min="1" max="100" step="1" value="1" required>
+            <label for="message">Précisions (facultatif)</label><textarea id="message" maxlength="1000" placeholder="Ex. besoin d’un bureau le mardi, questions sur l’abonnement..."></textarea>
+            <button type="submit" class="btn">Préparer mon message</button>
+          </fieldset>
+        </form>
+        <p class="help">Les informations restent sur votre appareil jusqu’à ce que vous décidiez d’envoyer votre e-mail. Aucune réservation n’est confirmée automatiquement.</p>
+        <noscript><p>JavaScript est désactivé : contactez-nous directement par <a href="tel:+33638112524">téléphone</a> ou <a href="mailto:ljp-studio@protonmail.com">e-mail</a>.</p></noscript>
+      </div>
+      <div class="message-card" id="message-preview" aria-labelledby="preview-title">
+        <h2 id="preview-title">Envoyer votre demande</h2>
+        <p>Si votre messagerie ne s’ouvre pas, utilisez Gmail depuis le navigateur ou copiez votre message.</p>
+        <p class="email-line"><strong>Destinataire :</strong> ljp-studio@protonmail.com</p>
+        <div id="prepared-actions" hidden>
+          <label for="prepared-subject">Objet</label><input id="prepared-subject" readonly>
+          <label for="prepared-body">Votre message</label><textarea id="prepared-body" readonly></textarea>
+          <a class="btn" id="open-mail" href="mailto:ljp-studio@protonmail.com">Ouvrir ma messagerie</a>
+          <a class="btn btn-secondary" id="open-gmail" href="https://mail.google.com/mail/" target="_blank" rel="noopener noreferrer">Ouvrir Gmail dans le navigateur</a>
+          <button type="button" class="btn btn-secondary" id="copy-request">Copier le message</button>
+        </div>
+        <p id="form-status" role="status" aria-live="polite" class="field-status">Complétez la demande pour préparer le brouillon.</p>
+        <a class="btn btn-secondary" href="tel:+33638112524">Appeler le 06 38 11 25 24</a>
+      </div>
+    </section>
+    <p class="notice">Une demande ne vaut pas réservation : attendez notre confirmation de disponibilité avant de vous déplacer.</p>
     <section>
       <h2>Nous contacter directement</h2>
       <address>Unicowork, 120 rue du Bourg Belé, 72000 Le Mans<br>
